@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KasiGlow | Book a wash</title>
+  <meta name="description" content="Wash smart. Drive fresh. Pick a wash, choose a free time and book your bay at KasiGlow car wash.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M32 10C32 10 16 30 16 40a16 16 0 0 0 32 0C48 30 32 10 32 10Z' fill='%23E6FF2E'/%3E%3C/svg%3E">
+  <link rel="preload" href="/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#book">Skip to booking</a>
+  <div class="top-glow" aria-hidden="true"></div>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="/" aria-label="KasiGlow home"><img src="/images/kasiglow-logo.webp" alt="KasiGlow Local Car Care" class="brand-logo"></a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#top" class="is-active" aria-current="page">Home</a>
+      <a href="#menu">Wash menu</a>
+      <a href="#book">Booking</a>
+      <a href="#my-booking">My booking</a>
+      <a href="#dashboard">Staff dashboard</a>
+    </nav>
+    <a class="btn btn-ghost" href="#book">Book a wash</a>
+  </header>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <p class="hero-kicker"><span></span> LOCAL CAR CARE, ELEVATED</p>
+    <h1 id="heroTitle">Wash smart.<br>Drive <em>fresh.</em></h1>
+
+    <div class="hero-stage">
+      <div class="hero-media">
+        <svg class="scene" viewBox="0 30 800 440" role="img" aria-label="A black car covered in suds beside a yellow bucket" focusable="false" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="brick" width="64" height="32" patternUnits="userSpaceOnUse">
+              <rect width="64" height="32" fill="#4D2820"/>
+              <path d="M0 0H64M0 16H64M0 32H64M32 0V16M0 16V32M64 16V32" stroke="#25120E" stroke-width="2" fill="none"/>
+            </pattern>
+            <linearGradient id="wallShade" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#000" stop-opacity=".82"/>
+              <stop offset=".55" stop-color="#000" stop-opacity=".4"/>
+              <stop offset="1" stop-color="#000" stop-opacity=".2"/>
+            </linearGradient>
+            <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1B1B1B"/>
+              <stop offset="1" stop-color="#050505"/>
+            </linearGradient>
+            <linearGradient id="blackPaint" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#46484B"/>
+              <stop offset=".35" stop-color="#17181A"/>
+              <stop offset="1" stop-color="#050505"/>
+            </linearGradient>
+            <linearGradient id="darkGlass" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3C5266"/>
+              <stop offset="1" stop-color="#0A1119"/>
+            </linearGradient>
+            <path id="bodyShape" d="M36 218 L36 160 Q36 145 52 143 L112 136 L148 84 Q158 68 182 68 L372 68 Q404 68 426 94 L468 136 L556 145 Q604 151 606 182 L606 218 Z"/>
+            <clipPath id="bodyClip"><use href="#bodyShape"/></clipPath>
+            <g id="wheel">
+              <circle r="38" fill="#0A0A0A"/>
+              <circle r="26" fill="#9A9A9A"/>
+              <circle r="26" fill="none" stroke="#5E5E5E" stroke-width="3"/>
+              <g stroke="#6B6B6B" stroke-width="6" stroke-linecap="round">
+                <line x1="0" y1="0" x2="19" y2="0"/><line x1="0" y1="0" x2="5.9" y2="18"/>
+                <line x1="0" y1="0" x2="-15.4" y2="11.2"/><line x1="0" y1="0" x2="-15.4" y2="-11.2"/>
+                <line x1="0" y1="0" x2="5.9" y2="-18"/>
+              </g>
+              <path d="M-24 -6 A25 25 0 0 1 -8 -24 L-4 -15 A16 16 0 0 0 -15 -5Z" fill="#E6FF2E"/>
+              <circle r="7" fill="#2E2E2E"/>
+            </g>
+          </defs>
+
+          <rect width="800" height="345" fill="url(#brick)"/>
+          <rect width="800" height="345" fill="url(#wallShade)"/>
+          <rect y="345" width="800" height="175" fill="url(#floor)"/>
+          <ellipse cx="500" cy="415" rx="330" ry="14" fill="#000" opacity=".55"/>
+          <path d="M120 470 L700 470" stroke="#fff" stroke-opacity=".05" stroke-width="2"/>
+
+          <g transform="translate(140 170)">
+            <g clip-path="url(#bodyClip)">
+              <rect x="30" y="60" width="590" height="165" fill="url(#blackPaint)"/>
+              <rect x="30" y="200" width="590" height="20" fill="#000" opacity=".5"/>
+              <circle cx="160" cy="200" r="49" fill="#000"/>
+              <circle cx="484" cy="200" r="49" fill="#000"/>
+            </g>
+            <path d="M190 72 L372 72" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+            <path d="M60 156 L560 158" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+            <path d="M162 86 Q166 80 182 80 L192 80 L192 130 L128 130 Z" fill="url(#darkGlass)"/>
+            <path d="M204 80 L370 80 Q392 80 408 98 L444 130 L204 130 Z" fill="url(#darkGlass)"/>
+            <path d="M228 84 L262 84 L236 126 L214 126 Z" fill="#fff" opacity=".12"/>
+            <path d="M198 132 L198 214 M352 132 L352 214" stroke="#fff" stroke-opacity=".12" stroke-width="2" fill="none"/>
+            <rect x="316" y="148" width="26" height="6" rx="3" fill="#fff" opacity=".14"/>
+            <rect x="164" y="148" width="26" height="6" rx="3" fill="#fff" opacity=".14"/>
+            <path d="M430 126 L446 124 Q452 126 450 134 L436 136 Z" fill="#111"/>
+            <path d="M580 152 L606 160 L606 174 L576 170 Z" fill="#E8F2FF"/>
+            <rect x="36" y="150" width="9" height="22" rx="2" fill="#FF5A44"/>
+            <use href="#wheel" x="160" y="200"/>
+            <use href="#wheel" x="484" y="200"/>
+            <g fill="#fff" clip-path="url(#bodyClip)">
+            <circle cx="295" cy="143" r="4" opacity="0.73"/>
+            <circle cx="147" cy="175" r="2" opacity="0.59"/>
+            <circle cx="211" cy="82" r="1.5" opacity="0.79"/>
+            <circle cx="263" cy="129" r="2" opacity="0.80"/>
+            <circle cx="536" cy="148" r="3" opacity="0.73"/>
+            <circle cx="322" cy="156" r="3" opacity="0.71"/>
+            <circle cx="183" cy="169" r="1.5" opacity="0.58"/>
+            <circle cx="258" cy="195" r="1.5" opacity="0.64"/>
+            <circle cx="440" cy="125" r="2.5" opacity="0.86"/>
+            <circle cx="192" cy="81" r="3.5" opacity="0.85"/>
+            <circle cx="192" cy="196" r="3" opacity="0.95"/>
+            <circle cx="112" cy="146" r="2" opacity="0.90"/>
+            <circle cx="576" cy="185" r="3.5" opacity="0.57"/>
+            <circle cx="185" cy="177" r="3" opacity="0.76"/>
+            <circle cx="310" cy="155" r="2" opacity="0.66"/>
+            <circle cx="139" cy="118" r="2" opacity="0.59"/>
+            <circle cx="118" cy="129" r="5" opacity="0.78"/>
+            <circle cx="216" cy="74" r="2" opacity="0.74"/>
+            <circle cx="82" cy="141" r="2" opacity="0.87"/>
+            <circle cx="486" cy="182" r="3.5" opacity="0.70"/>
+            <circle cx="85" cy="153" r="3.5" opacity="0.84"/>
+            <circle cx="298" cy="130" r="5" opacity="0.85"/>
+            <circle cx="104" cy="171" r="4" opacity="0.65"/>
+            <circle cx="121" cy="150" r="3" opacity="0.81"/>
+            <circle cx="416" cy="96" r="2.5" opacity="0.90"/>
+            <circle cx="117" cy="135" r="1.5" opacity="0.83"/>
+            <circle cx="294" cy="106" r="3.5" opacity="0.70"/>
+            <circle cx="333" cy="157" r="4" opacity="0.68"/>
+            <circle cx="197" cy="149" r="3" opacity="0.78"/>
+            <circle cx="66" cy="152" r="5" opacity="0.81"/>
+            <circle cx="194" cy="115" r="5" opacity="0.75"/>
+            <circle cx="130" cy="180" r="2.5" opacity="0.58"/>
+            <circle cx="296" cy="151" r="3.5" opacity="0.77"/>
+            <circle cx="529" cy="174" r="2" opacity="0.64"/>
+            <circle cx="548" cy="197" r="5" opacity="0.94"/>
+            <circle cx="325" cy="75" r="3.5" opacity="0.86"/>
+            <circle cx="315" cy="74" r="2" opacity="0.72"/>
+            <circle cx="288" cy="184" r="2" opacity="0.85"/>
+            <circle cx="288" cy="143" r="5" opacity="0.81"/>
+            <circle cx="255" cy="180" r="2.5" opacity="0.67"/>
+            <circle cx="65" cy="189" r="2" opacity="0.75"/>
+            <circle cx="273" cy="194" r="3" opacity="0.65"/>
+            <circle cx="318" cy="114" r="4" opacity="0.76"/>
+            <circle cx="181" cy="96" r="3.5" opacity="0.56"/>
+            <circle cx="397" cy="177" r="5" opacity="0.63"/>
+            <circle cx="400" cy="139" r="2" opacity="0.64"/>
+            <circle cx="458" cy="175" r="3" opacity="0.79"/>
+            <circle cx="285" cy="192" r="2" opacity="0.63"/>
+            <circle cx="361" cy="116" r="3" opacity="0.60"/>
+            <circle cx="325" cy="169" r="2.5" opacity="0.87"/>
+            <circle cx="312" cy="73" r="5" opacity="0.91"/>
+            <circle cx="311" cy="95" r="2" opacity="0.89"/>
+            <circle cx="331" cy="126" r="1.5" opacity="0.80"/>
+            <circle cx="243" cy="118" r="2" opacity="0.59"/>
+            <circle cx="515" cy="184" r="3.5" opacity="0.78"/>
+            <circle cx="554" cy="167" r="3.5" opacity="0.60"/>
+            <circle cx="432" cy="170" r="3.5" opacity="0.63"/>
+            <circle cx="210" cy="83" r="1.5" opacity="0.64"/>
+            <circle cx="412" cy="144" r="3.5" opacity="0.76"/>
+            <circle cx="160" cy="86" r="1.5" opacity="0.60"/>
+            <circle cx="325" cy="169" r="1.5" opacity="0.59"/>
+            <circle cx="182" cy="188" r="5" opacity="0.72"/>
+            <circle cx="404" cy="141" r="1.5" opacity="0.70"/>
+            <circle cx="282" cy="134" r="3.5" opacity="0.79"/>
+            <circle cx="313" cy="105" r="3" opacity="0.56"/>
+            <circle cx="476" cy="146" r="3.5" opacity="0.85"/>
+            <circle cx="282" cy="132" r="2.5" opacity="0.57"/>
+            <circle cx="96" cy="175" r="2" opacity="0.94"/>
+            <circle cx="290" cy="157" r="3" opacity="0.81"/>
+            <circle cx="425" cy="117" r="2" opacity="0.93"/>
+            <circle cx="543" cy="172" r="3" opacity="0.66"/>
+            <circle cx="384" cy="164" r="2.5" opacity="0.80"/>
+            <circle cx="593" cy="189" r="1.5" opacity="0.80"/>
+            <circle cx="240" cy="114" r="2" opacity="0.89"/>
+            <circle cx="279" cy="104" r="3" opacity="0.61"/>
+            <circle cx="409" cy="145" r="3" opacity="0.58"/>
+            <circle cx="87" cy="143" r="4" opacity="0.67"/>
+            <circle cx="106" cy="162" r="3" opacity="0.73"/>
+            <circle cx="265" cy="192" r="2.5" opacity="0.58"/>
+            <circle cx="370" cy="173" r="3" opacity="0.87"/>
+            <circle cx="345" cy="179" r="2" opacity="0.59"/>
+            <circle cx="296" cy="181" r="2.5" opacity="0.76"/>
+            <circle cx="347" cy="144" r="3.5" opacity="0.58"/>
+            <circle cx="398" cy="89" r="3.5" opacity="0.65"/>
+            <circle cx="164" cy="169" r="4" opacity="0.71"/>
+            <circle cx="419" cy="134" r="2" opacity="0.83"/>
+            <circle cx="416" cy="181" r="2" opacity="0.91"/>
+            <circle cx="277" cy="89" r="3.5" opacity="0.82"/>
+            <circle cx="221" cy="121" r="3" opacity="0.94"/>
+            <circle cx="144" cy="98" r="4" opacity="0.79"/>
+            <circle cx="166" cy="94" r="2" opacity="0.91"/>
+            <circle cx="267" cy="194" r="2" opacity="0.74"/>
+            <circle cx="165" cy="76" r="3.5" opacity="0.94"/>
+            <circle cx="488" cy="171" r="1.5" opacity="0.81"/>
+            <circle cx="250" cy="174" r="2" opacity="0.72"/>
+            <circle cx="363" cy="93" r="2" opacity="0.88"/>
+            <circle cx="158" cy="141" r="2" opacity="0.93"/>
+            <circle cx="354" cy="200" r="2" opacity="0.69"/>
+            <circle cx="300" cy="196" r="4" opacity="0.55"/>
+            <circle cx="174" cy="143" r="1.5" opacity="0.89"/>
+            <circle cx="516" cy="163" r="2" opacity="0.67"/>
+            <circle cx="230" cy="121" r="3" opacity="0.63"/>
+            <circle cx="252" cy="84" r="3" opacity="0.78"/>
+            <circle cx="267" cy="179" r="2" opacity="0.59"/>
+            <circle cx="123" cy="160" r="3.5" opacity="0.80"/>
+            <circle cx="386" cy="111" r="2.5" opacity="0.81"/>
+            <circle cx="253" cy="136" r="2" opacity="0.79"/>
+            <circle cx="129" cy="170" r="5" opacity="0.64"/>
+            <circle cx="566" cy="200" r="2.5" opacity="0.78"/>
+            <circle cx="55" cy="156" r="2" opacity="0.65"/>
+            <circle cx="356" cy="104" r="3" opacity="0.79"/>
+            <circle cx="597" cy="192" r="3" opacity="0.85"/>
+            <circle cx="518" cy="188" r="1.5" opacity="0.61"/>
+            <circle cx="272" cy="74" r="2" opacity="0.78"/>
+            <circle cx="360" cy="113" r="1.5" opacity="0.84"/>
+            <circle cx="551" cy="160" r="2" opacity="0.78"/>
+            <circle cx="71" cy="164" r="3.5" opacity="0.79"/>
+            <circle cx="264" cy="77" r="5" opacity="0.91"/>
+            <circle cx="347" cy="155" r="2" opacity="0.95"/>
+            <circle cx="538" cy="145" r="3" opacity="0.65"/>
+            <circle cx="321" cy="191" r="4" opacity="0.90"/>
+            <circle cx="306" cy="92" r="5" opacity="0.63"/>
+            <circle cx="397" cy="95" r="1.5" opacity="0.81"/>
+            <circle cx="213" cy="176" r="3" opacity="0.90"/>
+            <circle cx="166" cy="110" r="2.5" opacity="0.66"/>
+            <circle cx="446" cy="135" r="3" opacity="0.70"/>
+            <circle cx="413" cy="185" r="2.5" opacity="0.94"/>
+            <circle cx="115" cy="157" r="2" opacity="0.73"/>
+            <circle cx="378" cy="107" r="2" opacity="0.62"/>
+            <circle cx="125" cy="187" r="3.5" opacity="0.55"/>
+            <circle cx="398" cy="198" r="5" opacity="0.62"/>
+            <circle cx="288" cy="170" r="2.5" opacity="0.65"/>
+            <circle cx="347" cy="181" r="3" opacity="0.56"/>
+            <circle cx="377" cy="163" r="2" opacity="0.68"/>
+            <circle cx="383" cy="149" r="5" opacity="0.73"/>
+            <circle cx="81" cy="188" r="5" opacity="0.78"/>
+            <circle cx="432" cy="177" r="3" opacity="0.86"/>
+            <circle cx="321" cy="155" r="3.5" opacity="0.65"/>
+            <circle cx="272" cy="117" r="1.5" opacity="0.60"/>
+            <circle cx="460" cy="138" r="1.5" opacity="0.65"/>
+            <circle cx="59" cy="199" r="2.5" opacity="0.67"/>
+            <circle cx="130" cy="146" r="3" opacity="0.78"/>
+            <circle cx="554" cy="185" r="2" opacity="0.74"/>
+            <circle cx="155" cy="98" r="3" opacity="0.74"/>
+            <circle cx="315" cy="140" r="1.5" opacity="0.83"/>
+            <circle cx="143" cy="104" r="2.5" opacity="0.66"/>
+            <circle cx="244" cy="90" r="3" opacity="0.60"/>
+            <circle cx="330" cy="87" r="3.5" opacity="0.72"/>
+            <circle cx="347" cy="88" r="3" opacity="0.68"/>
+            <circle cx="295" cy="119" r="3" opacity="0.76"/>
+            </g>
+            <g stroke="#fff" stroke-linecap="round" opacity=".5" clip-path="url(#bodyClip)" fill="none">
+            <path d="M576 188V202" stroke-width="1.6"/>
+            <path d="M118 134V140" stroke-width="2.2"/>
+            <path d="M486 186V193" stroke-width="1.6"/>
+            <path d="M85 157V172" stroke-width="1.6"/>
+            <path d="M298 135V150" stroke-width="2.2"/>
+            <path d="M104 175V185" stroke-width="1.8"/>
+            <path d="M318 118V130" stroke-width="1.8"/>
+            <path d="M515 187V202" stroke-width="1.6"/>
+            <path d="M554 170V184" stroke-width="1.6"/>
+            <path d="M432 173V184" stroke-width="1.6"/>
+            <path d="M282 138V148" stroke-width="1.6"/>
+            <path d="M476 150V161" stroke-width="1.6"/>
+            <path d="M164 173V184" stroke-width="1.8"/>
+            <path d="M300 200V213" stroke-width="1.8"/>
+            <path d="M321 195V201" stroke-width="1.8"/>
+            <path d="M383 154V160" stroke-width="2.2"/>
+            <path d="M321 158V174" stroke-width="1.6"/>
+            </g>
+          </g>
+
+          <g transform="translate(62 322)">
+            <path d="M-2 8 Q52 -58 106 8" stroke="#8A8A8A" stroke-width="4" fill="none"/>
+            <path d="M0 0 L100 0 L88 96 Q86 104 76 104 L24 104 Q14 104 12 96 Z" fill="#F4B400"/>
+            <path d="M0 0 L100 0 L97 22 L3 22 Z" fill="#fff" opacity=".12"/>
+            <ellipse cx="50" cy="0" rx="50" ry="9" fill="#D99A00"/>
+            <ellipse cx="50" cy="0" rx="44" ry="6" fill="#26200A"/>
+            <rect x="26" y="40" width="48" height="30" rx="4" fill="#111"/>
+            <path d="M50 46 C50 46 41 56 41 61 a9 9 0 0 0 18 0 C59 56 50 46 50 46Z" fill="#E6FF2E"/>
+            <g fill="#fff" opacity=".9"><circle cx="22" cy="-6" r="7"/><circle cx="42" cy="-10" r="9"/><circle cx="64" cy="-7" r="8"/><circle cx="82" cy="-4" r="6"/><circle cx="52" cy="-16" r="5"/></g>
+          </g>
+        </svg>
+
+        <div class="hero-photo" aria-hidden="true"></div>
+        <button type="button" id="nextSlot" class="next-slot" hidden></button>
+      </div>
+
+      <ul class="pills">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>
+          <span id="pillPrice">Washes from R80</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="pillTime">30 to 120 minute washes</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          <span>Your bay is held when you confirm</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="hero-foot">
+      <p class="hero-description">A better kind of car care. Choose your finish, reserve your time and let our team bring back the shine — with transparent pricing for every vehicle.</p>
+      <a class="btn btn-lime btn-big" href="#book">
+        Book a wash
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <section id="menu" class="board" aria-labelledby="menuTitle">
+      <p class="eyebrow">THE KASIGLOW COLLECTION</p><h2 id="menuTitle">The wash menu</h2>
+      <p class="board-note">Explore every wash package and compare prices by vehicle class. This menu is separate from the booking form.</p>
+      <div class="menu-list" id="services" aria-live="polite"><p class="board-loading">Loading the menu...</p></div>
+    </section>
+
+    <section id="book" class="ticket" aria-labelledby="bookTitle">
+      <form id="bookingForm">
+        <p class="eyebrow">RESERVE YOUR EXPERIENCE</p><h2 id="bookTitle">Book your wash</h2>
+        <fieldset class="service-choice"><legend>Selected wash</legend><div id="bookingServiceChoices"></div></fieldset>
+
+        <fieldset class="group">
+          <legend>Date and time</legend>
+          <div class="date-row">
+            <label class="field">Date
+              <input type="date" name="date" id="date" required>
+            </label>
+            <div class="quick">
+              <button type="button" class="mini" data-offset="0">Today</button>
+              <button type="button" class="mini" data-offset="1">Tomorrow</button>
+            </div>
+          </div>
+          <div id="slots" class="slots" role="radiogroup" aria-label="Open times" aria-live="polite">
+            <p class="slots-note">Pick a date to see open times.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>You and your car</legend>
+          <div class="grid">
+            <label class="field">Full name
+              <input name="customerName" autocomplete="name" required placeholder="Thabo Mokoena">
+            </label>
+            <label class="field">Contact number
+              <input name="phone" type="tel" autocomplete="tel" required placeholder="0712345678">
+            </label>
+            <label class="field full">Vehicle registration
+              <input name="vehicleRegistration" required placeholder="GP 123-456" autocapitalize="characters">
+            </label>
+          </div>
+          <div class="chips" role="radiogroup" aria-label="Vehicle type">
+            <label class="chip"><input type="radio" name="vehicleType" value="Hatchback" required><span>Hatchback</span></label>
+            <label class="chip"><input type="radio" name="vehicleType" value="Sedan"><span>Sedan</span></label>
+            <label class="chip"><input type="radio" name="vehicleType" value="SUV"><span>SUV</span></label>
+            <label class="chip"><input type="radio" name="vehicleType" value="Bakkie"><span>Bakkie</span></label>
+            <label class="chip"><input type="radio" name="vehicleType" value="Minibus"><span>Minibus</span></label>
+            <label class="chip"><input type="radio" name="vehicleType" value="Other"><span>Other</span></label>
+          </div>
+        </fieldset>
+
+        <div class="perf" aria-hidden="true"></div>
+
+        <div class="stub-row">
+          <div id="summary" class="summary" aria-live="polite">Choose a wash, a date and a time.</div>
+          <button type="submit" class="btn btn-lime" id="confirmBtn">Confirm booking</button>
+        </div>
+        <p id="message" class="message" role="status"></p>
+      </form>
+
+      <article id="confirmation" class="receipt" hidden>
+        <h2 id="confirmTitle" tabindex="-1">You're booked in</h2>
+        <p id="confirmText"></p>
+        <dl class="receipt-list" id="receiptList"></dl>
+        <div class="perf" aria-hidden="true"></div>
+        <button type="button" class="btn btn-lime" id="againBtn">Book another wash</button>
+      </article>
+    </section>
+
+    <section id="my-booking" class="customer-dashboard" aria-labelledby="myBookingTitle">
+      <div class="dashboard-heading">
+        <div><p class="eyebrow">YOUR KASIGLOW ACCOUNT</p><h2 id="myBookingTitle">Your appointment</h2><p class="board-note">Check your appointment status or cancel an upcoming booking.</p></div>
+      </div>
+      <form id="bookingLookupForm" class="lookup-form">
+        <label class="field">Booking reference<input id="lookupReference" inputmode="numeric" required placeholder="e.g. 104"></label>
+        <label class="field">Contact number<input id="lookupPhone" type="tel" autocomplete="tel" required placeholder="Number used when booking"></label>
+        <button type="submit" class="btn btn-lime" id="lookupButton">Find my booking</button>
+      </form>
+      <p id="lookupMessage" class="message" role="status"></p>
+      <article id="customerBookingResult" class="customer-booking-card" hidden>
+        <div class="customer-booking-heading"><div><span class="eyebrow">APPOINTMENT DETAILS</span><h3 id="customerBookingRef"></h3></div><span id="customerBookingStatus" class="status-pill"></span></div>
+        <dl class="customer-booking-details" id="customerBookingDetails"></dl>
+        <p id="customerCancelNote" class="board-note"></p>
+        <button type="button" class="btn btn-danger" id="customerCancelButton">Cancel appointment</button>
+      </article>
+    </section>
+
+    <section id="dashboard" class="dashboard-panel" aria-labelledby="dashboardTitle">
+      <div class="dashboard-heading"><div><p class="eyebrow">OPERATIONS · STAFF ACCESS</p><h2 id="dashboardTitle">Daily bookings</h2><p class="board-note">View the day's confirmed and cancelled appointments in one place.</p></div><div class="dashboard-date"><label class="field">Booking date<input type="date" id="dashboardDate"></label></div></div>
+      <div id="dashboardGate" class="dashboard-gate"><p>Enter the staff dashboard PIN to view customer bookings.</p><form id="dashboardLogin" class="dashboard-login"><label class="field">Staff PIN<input type="password" id="dashboardPin" inputmode="numeric" autocomplete="current-password" required placeholder="Enter staff PIN"></label><button class="btn btn-lime" type="submit">Unlock dashboard</button></form><p id="dashboardMessage" class="message" role="status"></p></div>
+      <div id="dashboardContent" hidden><div class="dashboard-toolbar"><p id="dashboardSummary" class="dashboard-summary">Loading bookings...</p><button type="button" class="btn btn-ghost" id="dashboardRefresh">Refresh</button></div><div class="dashboard-stats" id="dashboardStats"></div><div class="table-wrap"><table class="bookings-table"><thead><tr><th>Time</th><th>Customer</th><th>Vehicle</th><th>Wash</th><th>Amount</th><th>Status</th></tr></thead><tbody id="dashboardBookings"><tr><td colspan="6" class="empty-row">Choose a date to load bookings.</td></tr></tbody></table></div><button type="button" class="text-button" id="dashboardLock">Lock dashboard</button></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand"><span>Kasi</span>Glow</span>
+    <span>Wash smart. Drive fresh. &copy; <span id="year"></span></span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
