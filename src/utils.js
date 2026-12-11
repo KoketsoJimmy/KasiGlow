@@ -1,3 +1,5 @@
+const BUSINESS_TIME_ZONE = process.env.BUSINESS_TIME_ZONE || "Africa/Johannesburg";
+
 function isValidDateString(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(`${value}T00:00:00Z`);
@@ -14,17 +16,33 @@ function minutesToTime(minutes) {
   return `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
 }
 
+// Return date/time according to the business timezone, regardless of the
+// timezone configured on the Render server or the customer's device.
+function getBusinessDateTime(now = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: BUSINESS_TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23"
+  }).formatToParts(now);
+
+  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  return {
+    date: `${values.year}-${values.month}-${values.day}`,
+    time: `${values.hour}:${values.minute}`,
+    minutes: Number(values.hour) * 60 + Number(values.minute)
+  };
+}
+
 function todayLocal() {
-  const now = new Date();
-  const year = now.getFullYear();
-  const month = String(now.getMonth() + 1).padStart(2, "0");
-  const day = String(now.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
+  return getBusinessDateTime().date;
 }
 
 function currentLocalMinutes() {
-  const now = new Date();
-  return now.getHours() * 60 + now.getMinutes();
+  return getBusinessDateTime().minutes;
 }
 
 function overlaps(startA, endA, startB, endB) {
@@ -32,6 +50,12 @@ function overlaps(startA, endA, startB, endB) {
 }
 
 module.exports = {
-  isValidDateString, timeToMinutes, minutesToTime,
-  todayLocal, currentLocalMinutes, overlaps
+  BUSINESS_TIME_ZONE,
+  isValidDateString,
+  timeToMinutes,
+  minutesToTime,
+  getBusinessDateTime,
+  todayLocal,
+  currentLocalMinutes,
+  overlaps
 };

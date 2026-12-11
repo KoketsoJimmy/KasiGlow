@@ -20,15 +20,31 @@ dateInput.min = localDate(0);
 
 /* ---------- helpers ---------- */
 
-function localDate(offsetDays) {
-  const d = new Date();
-  d.setDate(d.getDate() + offsetDays);
-  return d.toLocaleDateString("en-CA");
+function southAfricanNow() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Johannesburg",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit",
+    hourCycle: "h23"
+  }).formatToParts(new Date());
+  return Object.fromEntries(parts.map(part => [part.type, part.value]));
+}
+
+function localDate(offsetDays = 0) {
+  const now = southAfricanNow();
+  const date = new Date(Date.UTC(Number(now.year), Number(now.month) - 1, Number(now.day) + offsetDays));
+  return `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, "0")}-${String(date.getUTCDate()).padStart(2, "0")}`;
+}
+
+function southAfricanTime() {
+  const now = southAfricanNow();
+  return `${now.hour}:${now.minute}`;
 }
 
 function prettyDate(isoDate) {
   if (!isoDate) return "";
-  return new Date(`${isoDate}T00:00:00`).toLocaleDateString("en-ZA", {
+  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString("en-ZA", {
+    timeZone: "Africa/Johannesburg",
     weekday: "short", day: "numeric", month: "short"
   });
 }
@@ -211,6 +227,14 @@ dateInput.addEventListener("change", () => {
   updateSummary();
 });
 
+// Keep today's slot list current while the booking page remains open.
+// The server performs the authoritative past-time validation as well.
+setInterval(() => {
+  if (dateInput.value === localDate(0) && selectedService()) {
+    loadAvailability(selectedTime());
+  }
+}, 30000);
+
 slotsBox.addEventListener("change", () => {
   say("");
   updateSummary();
@@ -356,7 +380,8 @@ function renderCustomerBooking(booking) {
     <dt>Time</dt><dd>${escapeHtml(booking.startTime)} – ${escapeHtml(booking.endTime)}</dd>
     <dt>Total price</dt><dd>${money(booking.price)}</dd>
   `;
-  const appointmentPassed = booking.date < localDate(0) || (booking.date === localDate(0) && booking.startTime <= new Date().toTimeString().slice(0,5));
+  const appointmentPassed = booking.date < localDate(0) ||
+    (booking.date === localDate(0) && booking.startTime <= southAfricanTime());
   const canCancel = booking.status === "confirmed" && !appointmentPassed;
   customerCancelButton.hidden = !canCancel;
   $("#customerCancelNote").textContent = booking.status === "cancelled"

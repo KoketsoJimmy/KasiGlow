@@ -14,6 +14,7 @@ if (fs.existsSync(envFile)) {
 const config = {
   port: Number(process.env.PORT || 3000),
   businessName: process.env.BUSINESS_NAME || "KasiGlow",
+  businessTimeZone: process.env.BUSINESS_TIME_ZONE || "Africa/Johannesburg",
   openTime: process.env.OPEN_TIME || "08:00",
   closeTime: process.env.CLOSE_TIME || "17:00",
   slotInterval: Number(process.env.SLOT_INTERVAL_MINUTES || 30),
